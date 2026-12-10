@@ -5,7 +5,7 @@ object AppDependencies {
   private val sparkVersion = "4.3.0"
   private val netlibVersion = "3.0.3"
 
-  private val drtLibVersion = "v1501"
+  private val drtLibVersion = "v1510"
 
   val compileDependencies: Seq[ModuleID] = Seq(
     "org.apache.pekko"       %% "pekko-slf4j"             % pekkoVersion,
@@ -21,7 +21,7 @@ object AppDependencies {
     "org.apache.pekko"       %% "pekko-stream"            % pekkoVersion,
     "org.apache.pekko"       %% "pekko-pki"               % pekkoVersion,
     "org.apache.pekko"       %% "pekko-persistence-jdbc"  % "1.3.0",
-    "org.postgresql"          % "postgresql"              % "42.7.14",
+    "org.postgresql"          % "postgresql"              % "42.7.15",
     "joda-time"               % "joda-time"               % "2.15.1",
     "uk.gov.homeoffice"      %% "drt-lib"                 % drtLibVersion,
     "org.typelevel"          %% "cats-core"               % "2.13.0",
